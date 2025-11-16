@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+        .box2{
+            background-color: aquamarine;
+            border: 1px solid black;
+            width: 80%;
+            height: 600px;
+            margin: 10px auto;
+        }
+
+        .maindiv{
+             background-color: white;
+            border: 1px solid red;
+            width: 80%;
+            height: 500px;
+            margin: 50px auto;
+        }
+
+        .cardsdiv{
+           
+            width: 100%;
+            height: 90%;
+            margin: 20px auto;
+            display: flex;
+            justify-content: space-around;
+        }
+
+       .heading{
+        padding-bottom: 20px;
+       }
+
+        .cards{
+            
+            width: 30%;
+            height: 100%;
+        }
+
+        .twodiv{
+            margin: 20px;
+        }
+        .twodivv{
+            margin: 35px;
+        }
+
+        .btn{
+            margin: 25px;
+            padding: 05px 20px;
+            background-color: rgb(128, 128, 239);
+            color: white;
+        }
+        

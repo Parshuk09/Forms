@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fullform{
+    border: 2px solid black;
+    width: 60%;
+    height: auto;
+    margin-left: 250px;
+    padding-left: 30px;
+    margin-top: 20px;
+    background-image: linear-gradient(pink, skyblue);
+}
+.information sup{
+    color: red;
+}
+
+.heading{
+    font-weight: 50;
+    margin: 20px;
+    padding-left: 90px;
+}
+
+
+.inputform{
+    width: 90%;
+    height: 30px;
+}
+
+.schoolerform{
+    width: 44%;
+    height: 30px;
+}
+
+.third{
+    font-weight: 500;
+    margin-left: 200px;
+}
+
+
+.capcha{
+   
+    width: 20%;
+    height: 40px;
+    margin: 20px;
+    margin-left: 40%;
+    background-color: white;
+}
+
+.btn{
+    margin-left: 300px;
+    padding: 5px 40px;
+    font-weight: 100;
+    background-color: rgb(78, 78, 242);
+    margin-bottom: 30px;
+}
